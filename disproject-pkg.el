@@ -1,0 +1,2 @@
+;; Generated package description from disproject.el  -*- mode: lisp-data; no-byte-compile: t -*-
+(define-package "disproject" "2.2.0.0.20260114.143840" "Dispatch project commands with Transient" '((emacs "29.4") (transient "0.9.2")) :commit "9282473adbf450785741fe6cd02abf6ffed7b9f0" :authors '(("Alvin Hsu" . "aurtzy@gmail.com")) :maintainer '("Alvin Hsu" . "aurtzy@gmail.com") :keywords '("convenience" "files" "vc") :url "https://github.com/aurtzy/disproject")
